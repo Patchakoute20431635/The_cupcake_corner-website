@@ -10,28 +10,36 @@ h1 {
     color: rgb(120, 167, 255);
     text-align: center;
     text-shadow:
-        -2px -2px 0 floralwhite,
-         2px -2px 0 floralwhite,
-        -2px  2px 0 floralwhite,
-         2px  2px 0 floralwhite;
+        -1px -1px 0 floralwhite,
+         1px -1px 0 floralwhite,
+        -1px  1px 0 floralwhite,
+         1px  1px 0 floralwhite;
 }
 
 h2{
     text-align: center;
-    color:lightcoral
+    color:rgb(120, 167, 255);
+    text-shadow:
+        -1px -1px 0 floralwhite,
+         1px -1px 0 floralwhite,
+        -1px  1px 0 floralwhite,
+         1px  1px 0 floralwhite;
 }
 
 h3{
     text-align: center;
-    color:rgb(150, 134, 240)
+    color:lightcoral;
+    text-shadow:
+        -1px -1px 0 floralwhite,
+         1px -1px 0 floralwhite,
+        -1px  1px 0 floralwhite,
+         1px  1px 0 floralwhite;
 }
 
 p{
    color: lightcoral;
    text-align: center;
 }
-
-
 
 ul {
     color: rgb(120, 167, 255);
@@ -74,7 +82,7 @@ a{
 }
 
 footer{
-    background-color: rosybrown;
+    background-color: #4e4545;
     font-family: Garamond, Georgia, Cambria, Cochin;
     height: 3em;
     padding-top: 0.1em;
@@ -103,14 +111,6 @@ footer p{
     animation: Jiggle 0.7s ease-in-out;
 }
 
-.slogan-arc {
-    display: block;
-    width: 360px;
-    margin: -105px auto 0;
-    position: relative;
-    z-index: 20;
-}
-
 @keyframes Jiggle {
     0%   { transform: translateX(0); }
     10%  { transform: translateX(-2px); }
@@ -122,6 +122,14 @@ footer p{
     100% { transform: translateX(0); }
 }
 
+.slogan-arc {
+    display: block;
+    width: 360px;
+    margin: -105px auto 0;
+    position: relative;
+    z-index: 20;
+}
+
 /*Homepage Content*/
 
 .welcome {
@@ -129,12 +137,6 @@ footer p{
     margin: 5px auto;
     text-align: center;
     padding: 20px;
-}
-
-.why-visit h2 {
-    text-align: center;
-    color: lightcoral;
-    margin: 5px auto;
 }
 
 .why-visit ul {
@@ -187,6 +189,11 @@ footer p{
 .product-card h3 {
     color: cornflowerblue;
     margin-bottom: 6px;
+    text-shadow:
+        -1px -1px 0 whitesmoke,
+        1px -1px 0 whitesmoke,
+        -1px  1px 0 whitesmoke,
+        1px  1px 0 whitesmoke;
 }
 
 .product-card p {
